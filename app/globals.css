@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-background: #0a0a0f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #0a0a0f;
+  color: white;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-in-from-bottom-4 {
+  from { transform: translateY(1rem); }
+  to { transform: translateY(0); }
+}
+
+.animate-in {
+  animation-fill-mode: both;
+}
+
+.fade-in {
+  animation-name: fade-in;
+}
+
+.slide-in-from-bottom-4 {
+  animation-name: slide-in-from-bottom-4, fade-in;
+}
+
+.duration-400 {
+  animation-duration: 400ms;
+}
+
+/* Prose overrides for dark theme */
+.prose-invert {
+  --tw-prose-body: rgba(255,255,255,0.7);
+  --tw-prose-headings: rgba(255,255,255,0.9);
+  --tw-prose-code: rgba(167,139,250,1);
+  --tw-prose-pre-bg: rgba(255,255,255,0.05);
+  --tw-prose-bullets: rgba(255,255,255,0.3);
+}
